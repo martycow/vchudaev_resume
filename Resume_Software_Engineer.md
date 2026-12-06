@@ -4,11 +4,11 @@ Software Engineer (C#, .NET)
 
 Portland, OR  ·  [contact@vchudaev.dev](mailto:contact@vchudaev.dev)  ·  [linkedin.com/in/vchudaev](https://www.linkedin.com/in/vchudaev/)  ·  [github.com/martycow](https://github.com/martycow)
 
-Authorized to work in the U.S. without visa sponsorship.
+Authorized to work in the U.S. without visa sponsorship. Open to relocation within the U.S.
 
 **SUMMARY**
 
-Software engineer with **10+ years of C#** across game backends and clients, desktop and industrial software, and web. Recently built **Cedar Clerk**, a multi-tenant ASP.NET Core and Angular publishing platform with **1,700+ automated tests**, developed with AI coding agents. Owned SQL schemas, stored procedures and a large player-data migration for a PC MMORPG, shipped features to live mobile games with **50M+ downloads**, and led a team of four programmers.
+Software engineer with **10+ years of C#** across game backends and clients, desktop and industrial software, and web. Recently built **Cedar Clerk**, a multi-tenant ASP.NET Core and Angular publishing platform with **1,700+ automated tests**, developed with AI coding agents. Owned SQL schemas, stored procedures and a player-data migration for a PC MMORPG, shipped features to live mobile games with **50M+ downloads**, and led a team of four programmers.
 
 **TECHNICAL SKILLS**
 
@@ -20,7 +20,7 @@ Software engineer with **10+ years of C#** across game backends and clients, des
 
 **Frontend and desktop**  Angular, WPF, Electron, Unity UI
 
-**Testing and delivery**  xUnit, Playwright, Linux (systemd), DigitalOcean, scripted health-checked releases, CI/CD, iOS and Android releases
+**Testing and delivery**  xUnit, NUnit, Playwright, Linux (systemd), DigitalOcean, scripted health-checked releases, CI/CD, iOS and Android releases
 
 **Architecture**  Client-server, multi-tenancy, network serialization, dependency injection, SOLID
 
@@ -47,9 +47,9 @@ Unity Gameplay Engineer  |  Remote
 
 **Pantheon: Rise of the Fallen**  |  Client-server PC MMORPG ([Steam Early Access](https://store.steampowered.com/app/3107230/Pantheon_Rise_of_the_Fallen/))
 
-* Owned **end-to-end development of the mail and market systems**: database schemas, stored procedures, network serialization and UI.
-* Designed SQL schemas and executed a **large-scale player-data migration** across a shared MMO codebase.
-* Debugged server-side gameplay code and fixed network physics and pathfinding issues.
+* Owned **end-to-end development of the mail system** (shipped to public test realms) **and the market system**: database schemas, stored procedures, network serialization and UI.
+* Designed SQL schemas and executed a **player-data migration** across a shared MMO codebase.
+* Debugged server-side gameplay code and fixed network physics and pathfinding issues, including a client-server state-machine desync that made knockback loop at high ping.
 * Refactored the abilities loadout panel and the open-world climbing system.
 
 **Relocation to the U.S.**    June 2024 – September 2025
@@ -60,7 +60,7 @@ Unity Gameplay Engineer  |  Remote
 
 **Block City Wars 2**  |  Multiplayer open-world mobile game, 50M+ downloads ([Google Play](https://play.google.com/store/apps/details?id=block.app.wars))
 
-* Developed behavior-tree NPC AI on an **entity-component-system (ECS)** architecture.
+* Developed behavior-tree NPC AI on an **entity-component-system (ECS, Morpeh)** architecture, handling 100–200 NPCs at once.
 * Owned **network synchronization** (Photon) for all delivered features.
 * Built internal tools for designers to configure NPCs, districts, spawners and waypoints.
 
@@ -72,9 +72,8 @@ Lead Unity Engineer  |  Remote
 
 * **Lead and primary developer** of a new prototype; owned architecture, planning and estimates through frequent design pivots.
 
-**Beauty Tycoon**  |  Live mobile game ([App Store](https://apps.apple.com/us/app/beauty-tycoon-hair-salon-game/id1642963161))
-
-* **Led a team of four programmers**, owning planning and coordination.
+* Ported the prototype to WebGL.
+* **Led a team of four programmers** on a live mobile project, owning architecture, code review and code quality.
 
 **ChillBase (formerly ChillGaming)**    June 2020 – October 2022
 
@@ -82,10 +81,11 @@ Unity Gameplay Engineer  |  On-site
 
 **Combat Quest**  |  Mobile action RPG, 1M+ downloads ([Google Play](https://play.google.com/store/apps/details?id=com.chillgaming.combatquest))
 
-* **Tripled monthly revenue** by reworking the in-game offers system.
-* **Cut memory usage to 2 GB**, restoring support for older devices.
+* **Tripled monthly revenue**, from about $30K to $90K MRR within two weeks of the update, by reworking the in-game offers system.
+* **Cut memory usage from about 4 GB to 2 GB**, restoring support for older devices.
 * Reworked cross-store payment processing; integrated ads and analytics (AppsFlyer, Firebase).
 * Owned CI/CD, remote config and iOS and Android releases.
+* Wrote unit tests with NUnit.
 
 **MZTA (Moscow Factory of Thermal Automatics)**    May 2015 – June 2020
 

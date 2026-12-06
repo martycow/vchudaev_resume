@@ -4,7 +4,7 @@ Unity Gameplay Engineer
 
 Portland, OR  ·  [contact@vchudaev.dev](mailto:contact@vchudaev.dev)  ·  [linkedin.com/in/vchudaev](https://www.linkedin.com/in/vchudaev/)  ·  [github.com/martycow](https://github.com/martycow)
 
-Authorized to work in the U.S. without visa sponsorship.
+Authorized to work in the U.S. without visa sponsorship. Open to relocation within the U.S.
 
 **SUMMARY**
 
@@ -12,7 +12,7 @@ Unity gameplay engineer with **10+ years of software development** and 7+ years 
 
 **TECHNICAL SKILLS**
 
-**Core**  C#, Unity, Zenject (DI), UniTask, Addressables, ECS
+**Core**  C#, Unity, Zenject (DI), UniTask, Addressables, ECS (Morpeh)
 
 **Gameplay**  Core and meta gameplay, combat, abilities, behavior-tree AI, NPCs, character customization
 
@@ -28,6 +28,14 @@ Unity gameplay engineer with **10+ years of software development** and 7+ years 
 
 **Data**  SQL, database design, stored procedures, player-data migration
 
+**Testing**  NUnit unit tests
+
+**Process**  Git, Jira, Scrum
+
+**Platforms**  iOS, Android (incl. Huawei and Xiaomi devices), PC, WebGL
+
+**Other**  Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic), TypeScript, Angular, WPF
+
 **AI tooling**  Claude Code, Codex, agent orchestration for development workflows
 
 **EXPERIENCE**
@@ -38,11 +46,13 @@ Unity Gameplay Engineer  |  Remote
 
 **Pantheon: Rise of the Fallen**  |  3D high-fantasy MMORPG, PC ([Steam Early Access](https://store.steampowered.com/app/3107230/Pantheon_Rise_of_the_Fallen/))
 
-* Owned **end-to-end development of the mail and market systems**: database schemas, stored procedures, network serialization and UI.
-* Designed SQL schemas and executed a large-scale player-data migration across a shared MMO codebase.
+* Owned **end-to-end development of the mail system** (shipped to public test realms) **and the market system**: database schemas, stored procedures, network serialization and UI.
+* Designed SQL schemas and executed a player-data migration across a shared MMO codebase.
 * Refactored and tuned open-world climbing (ladders, slopes, edge detection, hanging); fixed network physics and pathfinding issues.
+* Fixed a **client-server state-machine desync** that, at high ping, made knockback into slopes and hills loop between client and server; traced it by mapping the client-server interaction timeline and fixed it with a guard condition.
 * Built new abilities, including graph-node logic and supporting runtime functionality.
 * Refactored the abilities loadout panel, adding customization and improving usability.
+* Fixed pets and added rendering of items on pets.
 
 **Relocation to the U.S.**    June 2024 – September 2025
 
@@ -52,10 +62,10 @@ Unity Gameplay Engineer  |  Remote
 
 **Block City Wars 2**  |  3D open-world multiplayer mobile shooter, 50M+ downloads ([Google Play](https://play.google.com/store/apps/details?id=block.app.wars))
 
-* Developed **behavior-tree NPC AI with ECS** for peaceful and hostile open-world characters.
+* Developed **behavior-tree NPC AI with ECS (Morpeh)** for peaceful and hostile open-world characters, handling 100–200 NPCs at once.
 * Built weapon and vehicle customization and upgrades, a character editor, and adaptive NGUI UI.
 * Owned multiplayer support and **network synchronization (Photon)** for all delivered features.
-* Created designer tools (custom inspectors, scene gizmos) for configuring NPCs, districts, spawners and waypoints.
+* Created designer tools (custom inspectors, scene gizmos) for configuring NPCs, districts, spawners and waypoints, and trained others to use them.
 
 **Ciprosoft**    October 2022 – June 2023
 
@@ -66,10 +76,8 @@ Lead Unity Engineer  |  Remote
 * **Lead and primary developer** of a new prototype, occasionally joined by a second engineer; owned planning, estimates and delivery.
 * Owned prototype architecture and technical implementation, adapting to frequent design pivots.
 * Implemented combat, abilities, character customization, inventory, UI, VFX and SFX systems.
-
-**Beauty Tycoon**  |  Mobile hair-salon tycoon game ([App Store](https://apps.apple.com/us/app/beauty-tycoon-hair-salon-game/id1642963161))
-
-* **Led a team of four programmers** on the live project, owning planning and coordination.
+* Ported the prototype to WebGL.
+* **Led a team of four programmers** on a live mobile project, owning architecture, code review and code quality.
 
 **ChillBase (formerly ChillGaming)**    June 2020 – October 2022
 
@@ -77,12 +85,13 @@ Unity Gameplay Engineer  |  On-site
 
 **Combat Quest**  |  3D mobile action RPG, 1M+ downloads, 4.5+ rating ([Google Play](https://play.google.com/store/apps/details?id=com.chillgaming.combatquest))
 
-* **Tripled monthly revenue** by reworking the in-game offers system.
+* **Tripled monthly revenue**, from about $30K to $90K MRR within two weeks of the update, by reworking the in-game offers system.
 * Built PvP gameplay, refined the ability system, and created VFX and SFX systems.
-* **Cut memory usage to 2 GB**, restoring support for older devices; optimized graphics and UI.
+* **Cut memory usage from about 4 GB to 2 GB**, restoring support for older devices; optimized graphics and UI.
 * Implemented advertising, battle pass and daily tasks; reworked cross-store payment processing.
 * Delivered meta-gameplay systems, including cutscenes, a global map and tutorials.
 * Owned CI/CD, remote config and DLC; shipped iOS and Android releases through soft and worldwide launch.
+* Wrote unit tests with NUnit.
 
 **MZTA (Moscow Factory of Thermal Automatics)**    May 2015 – June 2020
 

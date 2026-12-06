@@ -39,7 +39,7 @@
 
 | Field              | Value                                                                              |
 | ------------------ | ---------------------------------------------------------------------------------- |
-| Core               | C#, Unity, Zenject (DI), UniTask, Addressables, ECS                                |
+| Core               | C#, Unity, Zenject (DI), UniTask, Addressables, ECS (Morpeh)                       |
 | Gameplay           | Core and meta gameplay, combat, abilities, behavior-tree AI, NPCs, customization   |
 | Multiplayer        | Photon, network synchronization, client-server architecture                        |
 | UI                 | UGUI, NGUI, adaptive and pixel-perfect UI                                          |
@@ -48,7 +48,10 @@
 | Performance        | Unity Profiler, Xcode Memory Profiler, low-end device optimization                 |
 | Backend and data   | ASP.NET Core, Entity Framework Core, SQL, stored procedures, data migration        |
 | Frontend, desktop  | Angular, TypeScript, WPF, Electron                                                 |
-| Platforms          | iOS, Android, PC                                                                   |
+| Platforms          | iOS, Android (incl. Huawei and Xiaomi devices), PC, WebGL                          |
+| Testing            | NUnit, xUnit, Playwright                                                           |
+| Process            | Git, Jira, Scrum                                                                   |
+| Other              | Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic)  |
 | AI tooling         | Claude Code, Codex, Anthropic API                                                  |
 
 ## Experience
@@ -59,7 +62,7 @@
 | **[Visionary Realms](https://www.visionaryrealms.com/)**     | Unity Gameplay Engineer                                    | Full-time, remote  | 2025–2026 | *[Pantheon: Rise of the Fallen](https://store.steampowered.com/app/3107230/Pantheon_Rise_of_the_Fallen/)*  | PC MMORPG in Steam Early Access, spiritual successor to *EverQuest* |
 | *Relocation to the U.S.*                                     |                                                            |                    | 2024–2025 |                                                                                                            |                                                              |
 | **[Cubic Games](https://cubicgames.com/)**                   | Unity Gameplay Engineer                                    | Full-time, remote  | 2023–2024 | *[Block City Wars 2](https://play.google.com/store/apps/details?id=block.app.wars)*                        | 50M+ downloads                                               |
-| **[Ciprosoft](https://ciprosoft.com/)**                      | Lead Unity Engineer                                        | Full-time, remote  | 2022–2023 | *Dragon Game*, *[Beauty Tycoon](https://apps.apple.com/us/app/beauty-tycoon-hair-salon-game/id1642963161)* | Lead developer of the prototype; led four programmers on Beauty Tycoon |
+| **[Ciprosoft](https://ciprosoft.com/)**                      | Lead Unity Engineer                                        | Full-time, remote  | 2022–2023 | *Dragon Game* | Lead developer of the prototype, ported to WebGL; led a team of four programmers |
 | **[ChillBase](https://chillbase.net/)** (formerly ChillGaming) | Unity Gameplay Engineer                                  | Full-time, on-site | 2020–2022 | *[Combat Quest](https://play.google.com/store/apps/details?id=com.chillgaming.combatquest)*                | 1M+ downloads, tripled monthly revenue                       |
 | **[MZTA (Moscow Factory of Thermal Automatics)](https://mzta.ru/)** | Firmware Engineer → Angular Developer → Unity Software Engineer | Full-time, on-site | 2015–2020 | *[SuperSCADA](https://www.mzta.ru/program/sd-superscada)*, *KResource*, *USPD*                   | Unity-based SCADA, web platform, firmware; part-time until 2016 |
 
