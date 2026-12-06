@@ -1,0 +1,32 @@
+# Tell vchudaev_site to rebuild the website right away when the résumé changes.
+# Needs the secret SITE_DISPATCH_TOKEN: a fine-grained token for vchudaev_site only,
+# permission "Contents: Read and write". Without it, this job is skipped and the site
+# still picks up the change on its 30-minute schedule.
+name: Notify site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send repository_dispatch to vchudaev_site
+        env:
+          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "SITE_DISPATCH_TOKEN is not set; the site will update on its schedule."
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/martycow/vchudaev_site/dispatches \
+            -d '{"event_type":"resume-updated"}'
+          echo "Site build requested."
