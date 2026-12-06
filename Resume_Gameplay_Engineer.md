@@ -32,7 +32,7 @@ Unity gameplay engineer with **10+ years of software development** and 7+ years 
 
 **Process**  Git, Jira, Scrum
 
-**Platforms**  iOS, Android (incl. Huawei and Xiaomi devices), PC, WebGL
+**Platforms**  iOS, Android, PC, WebGL
 
 **Other**  Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic), TypeScript, Angular, WPF
 
