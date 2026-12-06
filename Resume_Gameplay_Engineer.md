@@ -95,7 +95,7 @@ Unity Gameplay Engineer  |  On-site
 
 **MZTA (Moscow Factory of Thermal Automatics)**    May 2015 – June 2020
 
-Firmware Engineer → Angular Developer → Unity Software Engineer  |  On-site
+Software Engineer  |  On-site
 
 **Unity Software Engineer (2018–2020)**  |  SuperSCADA, industrial SCADA suite built on Unity ([product page](https://www.mzta.ru/program/sd-superscada))
 
