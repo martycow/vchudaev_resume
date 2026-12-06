@@ -48,7 +48,7 @@
 | Performance        | Unity Profiler, Xcode Memory Profiler, low-end device optimization                 |
 | Backend and data   | ASP.NET Core, Entity Framework Core, SQL, stored procedures, data migration        |
 | Frontend, desktop  | Angular, TypeScript, WPF, Electron                                                 |
-| Platforms          | iOS, Android (incl. Huawei and Xiaomi devices), PC, WebGL                          |
+| Platforms          | iOS, Android, PC, WebGL                          |
 | Testing            | NUnit, xUnit, Playwright                                                           |
 | Process            | Git, Jira, Scrum                                                                   |
 | Other              | Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic)  |
