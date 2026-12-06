@@ -1,4 +1,4 @@
-# Tell vchudaev_site to rebuild the website right away when the résumé changes.
+# Tell vchudaev_site to rebuild the website right away when the resume changes.
 # Needs the secret SITE_DISPATCH_TOKEN: a fine-grained token for vchudaev_site only,
 # permission "Contents: Read and write". Without it, this job is skipped and the site
 # still picks up the change on its 30-minute schedule.
