@@ -1,9 +1,9 @@
-# Viacheslav (Slava) Chudaev - Unity Gameplay and Software Engineer
+# Slava Chudaev - Game Developer and Software Engineer
 
-## Full Resume
+## Full Resumes
 
-- Unity Gameplay Engineer: [PDF](Resume_Gameplay_Engineer.pdf) · [DOCX](Resume_Gameplay_Engineer.docx) · [Markdown](Resume_Gameplay_Engineer.md)
-- Software Engineer (C#, .NET): [PDF](Resume_Software_Engineer.pdf) · [DOCX](Resume_Software_Engineer.docx) · [Markdown](Resume_Software_Engineer.md)
+- Unity Gameplay Engineer: [PDF](Gamedev/Gameplay/Resume_Gameplay_Engineer.pdf) · [DOCX](Gamedev/Gameplay/Resume_Gameplay_Engineer.docx)
+- Software Engineer: [PDF](Software/Resume_Software_Engineer.pdf) · [DOCX](Software/Resume_Software_Engineer.docx)
 
 ## Brief
 
@@ -14,7 +14,6 @@
 | First name                     | **Viacheslav** |
 | Short name                     | Slava          |
 | Last name                      | **Chudaev**    |
-| Nickname                       | martycow       |
 | Authorized to work in the U.S. | Yes            |
 | Need visa sponsorship          | No             |
 
@@ -30,7 +29,7 @@
 
 | Field               | Value                                     |
 | ------------------- | ----------------------------------------- |
-| Job type            | **Full-time**                             |
+| Job type            | **Full-time**, **Contract**               |
 | Location type       | Remote, Hybrid, On-site                   |
 | Preferred location  | **Remote** or **On-site in Portland, OR** |
 | Relocation          | Open to relocation within the U.S.        |
@@ -48,7 +47,7 @@
 | Performance        | Unity Profiler, Xcode Memory Profiler, low-end device optimization                 |
 | Backend and data   | ASP.NET Core, Entity Framework Core, SQL, stored procedures, data migration        |
 | Frontend, desktop  | Angular, TypeScript, WPF, Electron                                                 |
-| Platforms          | iOS, Android, PC, WebGL                          |
+| Platforms          | iOS, Android, PC, WebGL                                                            |
 | Testing            | NUnit, xUnit, Playwright                                                           |
 | Process            | Git, Jira, Scrum                                                                   |
 | Other              | Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic)  |
