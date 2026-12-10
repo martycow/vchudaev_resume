@@ -2,8 +2,11 @@
 
 ## Full Resumes
 
-- Unity Gameplay Engineer: [PDF](Gamedev/Gameplay/Resume_Gameplay_Engineer.pdf) · [DOCX](Gamedev/Gameplay/Resume_Gameplay_Engineer.docx)
+- Gameplay Engineer (Unity; learning Unreal): [PDF](Gamedev/Gameplay/Resume_Gameplay_Engineer.pdf) · [DOCX](Gamedev/Gameplay/Resume_Gameplay_Engineer.docx)
 - Software Engineer: [PDF](Software/Resume_Software_Engineer.pdf) · [DOCX](Software/Resume_Software_Engineer.docx)
+- Tools Engineer: [PDF](Gamedev/Tools/Resume_Tools_Engineer.pdf) · [DOCX](Gamedev/Tools/Resume_Tools_Engineer.docx)
+- Firmware Engineer: [PDF](Software/Firmware/Resume_Firmware_Engineer.pdf) · [DOCX](Software/Firmware/Resume_Firmware_Engineer.docx)
+- Cinematics and Video: [PDF](Video/Resume_Cinematics_and_Video.pdf) · [DOCX](Video/Resume_Cinematics_and_Video.docx)
 
 ## Brief
 
@@ -50,14 +53,14 @@
 | Platforms          | iOS, Android, PC, WebGL                                                            |
 | Testing            | NUnit, xUnit, Playwright                                                           |
 | Process            | Git, Jira, Scrum                                                                   |
-| Other              | Unreal Engine/C++ (personal and collaborative multiplayer projects), HLSL (basic)  |
+| Other              | Unreal Engine 5 and C++ (learning), HLSL (basic), Blender (modeling, rigging)     |
 | AI tooling         | Claude Code, Codex, Anthropic API                                                  |
 
 ## Experience
 
 | Company                                                      | Role                                                       | Type               | Years     | Project                                                                                                    | Note                                                         |
 |--------------------------------------------------------------|------------------------------------------------------------|--------------------|-----------|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|
-| **[Cedar Clerk](https://github.com/martycow/CedarClerk)**    | Full-Stack Engineer (independent project)                  | Personal project   | 2026–     | *Cedar Clerk*                                                                                              | ASP.NET Core and Angular publishing platform for indie creators |
+| **[Cedar Clerk](https://github.com/martycow/CedarClerk)**    | Full-Stack Engineer (independent project)                  | Personal project   | 2026      | *Cedar Clerk*                                                                                              | ASP.NET Core and Angular publishing platform for indie creators |
 | **[Visionary Realms](https://www.visionaryrealms.com/)**     | Unity Gameplay Engineer                                    | Full-time, remote  | 2025–2026 | *[Pantheon: Rise of the Fallen](https://store.steampowered.com/app/3107230/Pantheon_Rise_of_the_Fallen/)*  | PC MMORPG in Steam Early Access, spiritual successor to *EverQuest* |
 | *Relocation to the U.S.*                                     |                                                            |                    | 2024–2025 |                                                                                                            |                                                              |
 | **[Cubic Games](https://cubicgames.com/)**                   | Unity Gameplay Engineer                                    | Full-time, remote  | 2023–2024 | *[Block City Wars 2](https://play.google.com/store/apps/details?id=block.app.wars)*                        | 50M+ downloads                                               |
@@ -67,7 +70,7 @@
 
 ## Education
 
-Bachelor of Science in Information Technology
+Bachelor of Science in Computer Science and Engineering
 
 [RTU MIREA (Russian Technological University - Moscow Institute of Radio Engineering, Electronics and Automation)](https://english.mirea.ru/)
 
