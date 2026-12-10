@@ -26,7 +26,7 @@ Tools and gameplay engineer with **10+ years of C#** and 7+ years in Unity. I bu
 
 **Game engines**  Unity (professional since 2018); Unreal Engine 5 (learning)
 
-**Process**  Git, Jira, Scrum, NUnit, xUnit, Playwright
+**Process**  Git, Jira, Scrum, NUnit, xUnit, Playwright; Windows, macOS, Linux
 
 **EXPERIENCE**
 

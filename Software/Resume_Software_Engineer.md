@@ -22,7 +22,7 @@ Software engineer with **10+ years of C#** across client-server games, full-stac
 
 **Systems**  Client-server architecture, network serialization, multi-tenancy, DI, SOLID; RS-232/RS-485, Modbus
 
-**Testing and delivery**  xUnit, NUnit, Playwright, CI/CD, Linux (systemd), DigitalOcean, health-checked releases, iOS and Android releases
+**Testing and delivery**  xUnit, NUnit, Playwright, CI/CD, Windows, macOS, Linux (systemd), DigitalOcean, health-checked releases, iOS and Android releases
 
 **AI tooling**  Claude Code, Codex, Anthropic API, MCP servers, agent orchestration
 

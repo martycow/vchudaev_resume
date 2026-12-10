@@ -24,7 +24,7 @@ Software engineer who started in industrial automation: two years writing contro
 
 **Software**  Client-server architecture, network serialization, memory and performance profiling, WPF, Qt, Unity
 
-**Process**  Git, Jira, Scrum, CI/CD, NUnit, xUnit
+**Process**  Git, Jira, Scrum, CI/CD, NUnit, xUnit; Windows, macOS, Linux
 
 **EXPERIENCE**
 

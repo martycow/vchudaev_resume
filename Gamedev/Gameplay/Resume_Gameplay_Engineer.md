@@ -28,7 +28,7 @@ Gameplay engineer with **10+ years of C#** and 7+ years in Unity. I've shipped f
 
 **Performance**  Unity Profiler, Xcode Memory Profiler, memory, frame rate, UI and build size
 
-**Delivery**  Git, Jira, Scrum, CI/CD, NUnit, iOS and Android releases; platforms: PC, iOS, Android, WebGL
+**Delivery**  Git, Jira, Scrum, CI/CD, NUnit, iOS and Android releases; platforms: PC, iOS, Android, WebGL; Windows, macOS, Linux
 
 **EXPERIENCE**
 
