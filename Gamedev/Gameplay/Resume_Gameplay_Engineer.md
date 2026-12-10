@@ -92,7 +92,7 @@ Software Engineer  |  On-site
 
 **Cedar Station**  |  Cinematic indie game in Unity (pre-production, 2026–)
 
-* A personal game set in the Pacific Northwest. Modeled the hero, Russell the opossum, from scratch in Blender and rigged him with Auto-Rig Pro; devlog post with about 147K views.
+* Wrote my own dependency injection and the base architecture (saves, input, player controller); started adaptive audio. Modeled and rigged the hero, Russell the opossum, in Blender; devlog post with about 147K views.
 
 **Cedar Hub**  |  macOS toolkit for my game (Rust, 2026)
 
