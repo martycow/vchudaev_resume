@@ -1,6 +1,6 @@
 **Viacheslav (Slava) Chudaev**
 
-Gameplay Engineer (Unity, C#; learning Unreal Engine 5 and C++)
+Gameplay Engineer (Unity, C#)
 
 Portland, OR  ·  [contact@vchudaev.dev](mailto:contact@vchudaev.dev)  ·  [vchudaev.dev](https://vchudaev.dev)  ·  [linkedin.com/in/vchudaev](https://www.linkedin.com/in/vchudaev/)  ·  [github.com/martycow](https://github.com/martycow)
 
@@ -8,13 +8,13 @@ Authorized to work in the U.S. without visa sponsorship. Open to relocation with
 
 **SUMMARY**
 
-Gameplay engineer with **10+ years of C#** and 7+ years in Unity. I've shipped features to a PC MMORPG in Steam Early Access and to live mobile games with **50M+ and 1M+ downloads**: open-world NPC AI for 150–200 characters at once, abilities, customization, multiplayer sync and the tools designers use every day. I **tripled monthly revenue** on a live game by rebuilding its offers system. I've made games since school (GameMaker, Blitz3D, a Flash Battle City remake), and I'm now adding Unreal Engine 5 and C++ to my Unity work.
+Gameplay engineer with **10+ years of C#** and 7+ years in Unity. I've shipped features to a PC MMORPG in Steam Early Access and to live mobile games with **50M+ and 1M+ downloads**: open-world NPC AI for 150–200 characters at once, abilities, customization, multiplayer sync and the tools designers use every day. I **tripled monthly revenue** on a live game by rebuilding its offers system. I've made games since school (GameMaker, Blitz3D, a Flash Battle City remake).
 
 **TECHNICAL SKILLS**
 
-**Engines**  Unity (professional since 2018); Unreal Engine 5 (learning, personal projects)
+**Engines**  Unity (professional since 2018); Unreal Engine 5 (personal projects)
 
-**Languages**  C#, SQL; C++ (university, Qt; refreshing for Unreal); HLSL (basic)
+**Languages**  C#, SQL; C++ (university, Qt); HLSL (basic)
 
 **Gameplay**  Combat and abilities, NPC AI, spawning, waypoints and pursuit, open-world systems, weapon, vehicle and character customization, meta-game
 

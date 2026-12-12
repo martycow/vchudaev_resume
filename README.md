@@ -2,7 +2,7 @@
 
 ## Full Resumes
 
-- Gameplay Engineer (Unity; learning Unreal): [PDF](Gamedev/Gameplay/Resume_Gameplay_Engineer.pdf) · [DOCX](Gamedev/Gameplay/Resume_Gameplay_Engineer.docx)
+- Gameplay Engineer: [PDF](Gamedev/Gameplay/Resume_Gameplay_Engineer.pdf) · [DOCX](Gamedev/Gameplay/Resume_Gameplay_Engineer.docx)
 - Software Engineer: [PDF](Software/Resume_Software_Engineer.pdf) · [DOCX](Software/Resume_Software_Engineer.docx)
 - Tools Engineer: [PDF](Gamedev/Tools/Resume_Tools_Engineer.pdf) · [DOCX](Gamedev/Tools/Resume_Tools_Engineer.docx)
 - Firmware Engineer: [PDF](Software/Firmware/Resume_Firmware_Engineer.pdf) · [DOCX](Software/Firmware/Resume_Firmware_Engineer.docx)
@@ -53,7 +53,7 @@
 | Platforms          | iOS, Android, PC, WebGL                                                            |
 | Testing            | NUnit, xUnit, Playwright                                                           |
 | Process            | Git, Jira, Scrum                                                                   |
-| Other              | Unreal Engine 5 and C++ (learning), HLSL (basic), Blender (modeling, rigging)     |
+| Other              | Unreal Engine 5 (personal projects), HLSL (basic), Blender (modeling, rigging)    |
 | AI tooling         | Claude Code, Codex, Anthropic API                                                  |
 
 ## Experience

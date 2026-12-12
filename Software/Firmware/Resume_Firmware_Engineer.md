@@ -18,7 +18,7 @@ Software engineer who started in industrial automation: two years writing contro
 
 **Industrial**  SCADA, IEC 61131-3 languages (FBD, LD, ST), controller IDEs
 
-**Languages**  C#, C++ (university, Qt), SQL, TypeScript; Rust (personal tools, learning)
+**Languages**  C#, C++ (university, Qt), SQL, TypeScript; Rust (personal tools)
 
 **Hardware and debugging**  Bench testing with meters and controllers, field installation and updates, Raspberry Pi, protocol and file-format reverse engineering
 

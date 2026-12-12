@@ -24,7 +24,7 @@ Tools and gameplay engineer with **10+ years of C#** and 7+ years in Unity. I bu
 
 **AI tooling**  Claude Code, Claude API, OpenAI, local models (LM Studio), multi-agent workflows
 
-**Game engines**  Unity (professional since 2018); Unreal Engine 5 (learning)
+**Game engines**  Unity (professional since 2018); Unreal Engine 5 (personal projects)
 
 **Process**  Git, Jira, Scrum, NUnit, xUnit, Playwright; Windows, macOS, Linux
 
